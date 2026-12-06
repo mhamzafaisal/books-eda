@@ -26,6 +26,17 @@ This is **Project 2** of my data analytics portfolio.
 
 Non-parametric tests are used because prices are not normally distributed and ratings are ordinal. Effect sizes are reported next to p-values, since statistical significance alone does not show practical importance.
 
+## Key findings
+
+- **Dataset:** 1,000 books across 50 categories. 15% sit in the site's placeholder `Default` category, which is excluded from category comparisons.
+- **Prices:** range from £10.00 to £59.99 with a median of £35.98. The distribution is almost perfectly symmetric (skew -0.04) and has no IQR outliers, which points to prices spread evenly across a fixed range rather than a natural market distribution.
+- **H1, price vs rating:** no relationship (Spearman rho = 0.029, negligible, not significant). Higher-rated books do not cost more.
+- **H2, price across categories:** no meaningful difference between the 17 categories with 15+ books (Kruskal-Wallis p = 0.75, epsilon-squared = 0.018).
+- **Stock:** quantity is unrelated to price (rho = -0.013) and to rating (rho = 0.019).
+- **Data quality:** `availability`, `in_stock` and `num_reviews` are constant across all rows and carry no information.
+
+**Takeaway:** every tested relationship was negligible and not statistically significant. That is a valid result: it shows the site's values are largely independent of each other, consistent with it being a practice dataset rather than real market data.
+
 ## Figures
 
 | | |
